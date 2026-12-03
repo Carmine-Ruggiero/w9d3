@@ -1,18 +1,23 @@
-# React + Vite
+# EpiBooks · W9-D3
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Esercizio W9-D3: input controllati e form.
 
-Currently, two official plugins are available:
+`BookList` filtra i libri per titolo e prezzo massimo con due campi controllati gestiti da un unico `handleChange` (`[name]: value`). `SingleBook` evidenzia il libro cliccato con `setState` in forma funzionale.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Requisiti
 
-## React Compiler
+Node.js 22.12 o superiore (consigliato Node 24 LTS).
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Avvio
 
-## Expanding the Oxlint configuration
+```bash
+npm install
+npm run dev
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Script
 
-# Read me 
+- `npm run dev`: server di sviluppo su http://localhost:5173
+- `npm run build`: build di produzione in `dist/`
+- `npm run preview`: anteprima della build
+- `npm run lint`: controllo del codice con oxlint (regole degli hook incluse)
