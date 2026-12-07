@@ -2,19 +2,12 @@ import { Component } from 'react'
 import { Card } from 'react-bootstrap'
 
 class SingleBook extends Component {
-  state = {
-    selected: false,
-  }
-
-  // Il nuovo valore dipende dal precedente: setState con funzione
-  toggle = () => this.setState((prev) => ({ selected: !prev.selected }))
-
   render() {
-    const { book } = this.props
+    const { book, selected, onSelect } = this.props
     return (
       <Card
-        className={'book-cover' + (this.state.selected ? ' selected' : '')}
-        onClick={this.toggle}
+        className={'book-cover' + (selected ? ' selected' : '')}
+        onClick={onSelect}
       >
         <Card.Img variant="top" src={book.img} alt={book.title} />
         <Card.Body>
